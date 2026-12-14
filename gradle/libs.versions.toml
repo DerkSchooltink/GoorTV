@@ -2,7 +2,9 @@
 agp = "9.5.3"
 kotlin = "2.5.0"
 ksp = "2.3.15"
+# coil 3.7 and Compose 1.13 (BOM 2026.12) require compileSdk >= 37.1.
 compileSdk = "37"
+compileSdkMinor = "1"
 minSdk = "26"
 targetSdk = "37"
 compose-bom = "2026.09.00"
